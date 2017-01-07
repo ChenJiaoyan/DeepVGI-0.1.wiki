@@ -17,7 +17,7 @@ This wiki page is to present a tutorial to reproduce the experiment results used
 
 **2. Preparation**
 
-*  download codes and data:  `https://github.com/ChenJiaoyan/DeepVGI-0.1.git`. MapSwipe images are saved in *resources/imagery*. OSM buildings are saved in *resources/OSM_buildings*, MapSwipe labels are saved in *resources/labels*. The project can also be directly imported into IntelliJ as a maven project.
+*  download codes and data:  `git clone https://github.com/ChenJiaoyan/DeepVGI-0.1.git`. MapSwipe images are saved in *resources/imagery*. OSM buildings are saved in *resources/OSM_buildings*, MapSwipe labels are saved in *resources/labels*. The project can also be directly imported into IntelliJ as a maven project.
 
 *  clean: `mvn clean`
 
