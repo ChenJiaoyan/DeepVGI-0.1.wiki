@@ -49,7 +49,7 @@ This wiki page is to present a tutorial to reproduce the experiment results used
 **5. Evaluation**
 
 *  Execute run_active.sh: `./run_active.sh`. The script:
-1) evaluates ANN_S1 (Deep-OSM); 
+** evaluates ANN_S1 (Deep-OSM); 
 2) evaluates ANN_S2 (DeepVGI) with one batch (5) of MapSwipe-based actively sampled tiles; 
 3) evaluates ANN_S2 (DeepVGI) with two batches (10) of MapSwipe-based actively sampled tiles; 
 4) evaluates ANN_S2 (DeepVGI) with one batch (5) of Uncertainty-based actively sampled tiles; 
