@@ -1,7 +1,7 @@
-This wiki page is to present a tutorial to reproduce the experiment results used in the poster "DeepVGI: Deep Learning with Volunteered Geographic Information".
+This wiki page is to present a tutorial to reproduce the experiment results used in the poster paper "DeepVGI: Deep Learning with Volunteered Geographic Information".
 
 
-**1.  Requirements**
+**1.  System Requirements**
 
 *  Ubuntu 16.04 or Mac OS 10.10.5 (NOT tested on other platforms)
 
