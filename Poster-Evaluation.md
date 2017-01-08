@@ -3,7 +3,7 @@ This wiki page is to present a tutorial to reproduce the experiment results used
 
 **1.  System Requirements**
 
-*  Ubuntu 16.04 or Mac OS 10.10.5 (NOT tested on other platforms)
+*  Ubuntu 16.04 or Mac OS 10.10.5 
 
 *  JDK 1.8.0
 
@@ -13,6 +13,7 @@ This wiki page is to present a tutorial to reproduce the experiment results used
 
 *  IntelliJ
 
+(The code has NOT been tested on other platforms but can mostly work as it runs on JVM)
 
 **2. Preparation**
 
